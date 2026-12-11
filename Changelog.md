@@ -3,6 +3,7 @@
 Dates are commit dates from git history. Format follows [Keep a Changelog](https://keepachangelog.com/). `src/__init__.py` declares `__version__ = "1.0.0"`; no tags exist.
 
 ## [Unreleased]
+- License: change copyright holder in `LICENSE` from "ThoraVis" to "LSaiko" (MIT text otherwise unchanged) so GitHub detects the license.
 - Docs: add `CLAUDE.md`, `overview_architecture.md`, this changelog (branch `docs/standard-docs`).
 
 ## 2026-09-18
